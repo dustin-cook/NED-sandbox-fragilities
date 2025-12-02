@@ -3,3 +3,6 @@ matplotlib
 voila
 scipy
 ipywidgets
+numpy
+scipy
+ipykernel
